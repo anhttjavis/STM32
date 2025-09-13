@@ -1,0 +1,39 @@
+##IAR Ninja build file
+
+
+#Rules
+rule COMPDB_GEN
+  command = F$:\iar\ewarm-9.70.1\common\bin\ClangdCompDbGenerator.exe $gencommand -f "$rspfile_name"
+  description = Building $out...
+  rspfile = $rspfile_name
+  rspfile_content = $flags
+
+rule COMPDB_LINK
+  command = F$:\iar\ewarm-9.70.1\common\bin\ClangdCompDbLinker.exe -f "$rspfile_name"
+  description = Building $out...
+  rspfile = $rspfile_name
+  rspfile_content = $flags
+
+
+
+#Build steps
+build F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\BrowseInfo\led_10161194503931039746.dir\led.c.json : COMPDB_GEN 
+    flags = F$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\1_application\led\led.c -o F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Obj\Application_4454359601498626787.dir --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M3 --fpu=None --dlib_config F$:\iar\ewarm-9.70.1\arm\inc\c\DLib_Config_Normal.h -I F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\include\ -I F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\driver\include\ -I F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\1_application\include\ -Ol -e
+    gencommand = -output_file F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\BrowseInfo\led_10161194503931039746.dir\led.c.json -icc_path F$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe -source_file F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\1_application\led\led.c -work_dir F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\1_application\led -keyword_map_path F$:\iar\ewarm-9.70.1\common\config\ClangdConfig.json -object_file F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Obj\Application_4454359601498626787.dir\led.o
+    rspfile_name = F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\BrowseInfo\led_10161194503931039746.dir\led.c.json.rsp
+
+build F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\BrowseInfo\sources_3101483170402872225.dir\main.c.json : COMPDB_GEN 
+    flags = F$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\sources\main.c -o F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Obj\Application_4454359601498626787.dir --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M3 --fpu=None --dlib_config F$:\iar\ewarm-9.70.1\arm\inc\c\DLib_Config_Normal.h -I F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\include\ -I F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\driver\include\ -I F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\1_application\include\ -Ol -e
+    gencommand = -output_file F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\BrowseInfo\sources_3101483170402872225.dir\main.c.json -icc_path F$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe -source_file F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\sources\main.c -work_dir F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\sources -keyword_map_path F$:\iar\ewarm-9.70.1\common\config\ClangdConfig.json -object_file F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Obj\Application_4454359601498626787.dir\main.o
+    rspfile_name = F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\BrowseInfo\sources_3101483170402872225.dir\main.c.json.rsp
+
+build F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\BrowseInfo\driver_16109309872762563597.dir\gpio.c.json : COMPDB_GEN 
+    flags = F$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\driver\gpio.c -o F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Obj\Driver_11730756078600869996.dir --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M3 --fpu=None --dlib_config F$:\iar\ewarm-9.70.1\arm\inc\c\DLib_Config_Normal.h -I F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\include\ -I F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\driver\include\ -I F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\1_application\include\ -Ol -e
+    gencommand = -output_file F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\BrowseInfo\driver_16109309872762563597.dir\gpio.c.json -icc_path F$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe -source_file F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\driver\gpio.c -work_dir F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\driver -keyword_map_path F$:\iar\ewarm-9.70.1\common\config\ClangdConfig.json -object_file F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Obj\Driver_11730756078600869996.dir\gpio.o
+    rspfile_name = F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\BrowseInfo\driver_16109309872762563597.dir\gpio.c.json.rsp
+
+build F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\compile_commands.json : COMPDB_LINK F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\BrowseInfo\led_10161194503931039746.dir\led.c.json | F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\BrowseInfo\sources_3101483170402872225.dir\main.c.json $
+ F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\BrowseInfo\driver_16109309872762563597.dir\gpio.c.json
+    flags = -o F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\compile_commands.json F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\BrowseInfo\led_10161194503931039746.dir\led.c.json F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\BrowseInfo\sources_3101483170402872225.dir\main.c.json F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\BrowseInfo\driver_16109309872762563597.dir\gpio.c.json
+    rspfile_name = F$:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\compile_commands.json.rsp
+

@@ -1,0 +1,24 @@
+{
+  "configs": {
+    "${workspaceFolder}\\test.ewp": "Debug"
+  },
+  "project": {
+    "path": "${workspaceFolder}\\test.ewp"
+  },
+  "workbench": {
+    "path": "F:\\iar\\ewarm-9.70.1"
+  },
+  "workspace": {
+    "path": "${workspaceFolder}\\test.eww"
+  },
+  "workspaces": {
+    "${workspaceFolder}\\test.eww": {
+      "configs": {
+        "${workspaceFolder}\\test.ewp": "Debug"
+      },
+      "selected": {
+        "path": "${workspaceFolder}\\test.ewp"
+      }
+    }
+  }
+}

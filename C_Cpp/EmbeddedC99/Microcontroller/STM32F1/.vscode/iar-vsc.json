@@ -1,0 +1,24 @@
+{
+  "configs": {
+    "${workspaceFolder}\\test_lib\\stm32f103c8\\test.ewp": "Debug"
+  },
+  "project": {
+    "path": "${workspaceFolder}\\test_lib\\stm32f103c8\\test.ewp"
+  },
+  "workbench": {
+    "path": "F:\\iar\\ewarm-9.70.1"
+  },
+  "workspace": {
+    "path": "${workspaceFolder}\\test_lib\\stm32f103c8\\test.eww"
+  },
+  "workspaces": {
+    "${workspaceFolder}\\test_lib\\stm32f103c8\\test.eww": {
+      "configs": {
+        "${workspaceFolder}\\test_lib\\stm32f103c8\\test.ewp": "Debug"
+      },
+      "selected": {
+        "path": "${workspaceFolder}\\test_lib\\stm32f103c8\\test.ewp"
+      }
+    }
+  }
+}

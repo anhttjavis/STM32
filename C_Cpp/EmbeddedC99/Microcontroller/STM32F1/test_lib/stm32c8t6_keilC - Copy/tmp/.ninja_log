@@ -1,0 +1,39 @@
+# ninja log v6
+1	66	7794544827559782	test+STM32/src/test+STM32-stamp/test+STM32-mkdir	90dc9a59a8e89975
+66	128	7794544828189798	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-download	1a2a17a1890f1d74
+190	251	7794544829418066	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-patch	4bc2f3e969542d52
+1	66	7794544827559782	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-mkdir	90dc9a59a8e89975
+66	128	7794544828189798	test+STM32/src/test+STM32-stamp/test+STM32-download	1a2a17a1890f1d74
+128	190	7794544828805512	test+STM32/src/test+STM32-stamp/test+STM32-update	17999bd32444560
+128	190	7794544828805512	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-update	17999bd32444560
+399	473	7794544998338582	test+STM32/src/test+STM32-stamp/test+STM32-executes	5c1acad70e37c01e
+190	251	7794544829418066	test+STM32/src/test+STM32-stamp/test+STM32-patch	4bc2f3e969542d52
+850	915	7794548824455196	test+STM32/src/test+STM32-stamp/test+STM32-test	ba150a2c274b5212
+251	5135	7794544878245465	test+STM32/src/test+STM32-stamp/test+STM32-configure	705c9f9d9bd40674
+251	5135	7794544878245465	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-configure	705c9f9d9bd40674
+659	810	7794548821958394	test+STM32/src/test+STM32-stamp/test+STM32-database	fe6ccb8c2201cb7d
+659	810	7794548821958394	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-database	fe6ccb8c2201cb7d
+915	1010	7794548825389520	test+STM32/src/test+STM32-stamp/test+STM32-done	987df32b22457f05
+1	659	7794548815375556	test+STM32/src/test+STM32-stamp/test+STM32-build	1e8be4aea7bab98b
+1	659	7794548815375556	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/out/test/STM32/test.axf	1e8be4aea7bab98b
+1	659	7794548815375556	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-build	1e8be4aea7bab98b
+399	473	7794544998338582	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-executes	5c1acad70e37c01e
+810	850	7794548823465188	test+STM32/src/test+STM32-stamp/test+STM32-install	35d4178134e5e4b8
+810	850	7794548823465188	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-install	35d4178134e5e4b8
+850	915	7794548824455196	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-test	ba150a2c274b5212
+915	1010	7794548825389520	CMakeFiles/test+STM32-complete	987df32b22457f05
+915	1010	7794548825389520	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/CMakeFiles/test+STM32-complete	987df32b22457f05
+915	1010	7794548825389520	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-done	987df32b22457f05
+2	236	7794552550867763	test+STM32/src/test+STM32-stamp/test+STM32-build	1e8be4aea7bab98b
+2	236	7794552550867763	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/out/test/STM32/test.axf	1e8be4aea7bab98b
+2	236	7794552550867763	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-build	1e8be4aea7bab98b
+236	383	7794552553220496	test+STM32/src/test+STM32-stamp/test+STM32-database	fe6ccb8c2201cb7d
+236	383	7794552553220496	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-database	fe6ccb8c2201cb7d
+383	424	7794552554676239	test+STM32/src/test+STM32-stamp/test+STM32-install	35d4178134e5e4b8
+383	424	7794552554676239	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-install	35d4178134e5e4b8
+424	491	7794552555701934	test+STM32/src/test+STM32-stamp/test+STM32-test	ba150a2c274b5212
+424	491	7794552555701934	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-test	ba150a2c274b5212
+491	578	7794552556581947	CMakeFiles/test+STM32-complete	987df32b22457f05
+491	578	7794552556581947	test+STM32/src/test+STM32-stamp/test+STM32-done	987df32b22457f05
+491	578	7794552556581947	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/CMakeFiles/test+STM32-complete	987df32b22457f05
+491	578	7794552556581947	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-done	987df32b22457f05

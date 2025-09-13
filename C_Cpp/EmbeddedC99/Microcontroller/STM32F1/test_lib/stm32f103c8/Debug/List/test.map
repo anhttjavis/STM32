@@ -1,0 +1,211 @@
+###############################################################################
+#
+# IAR ELF Linker V9.70.1.475/W64 for ARM                  13/Sep/2025  13:07:46
+# Copyright 2007-2025 IAR Systems AB.
+#
+#    Output file  =
+#        F:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Exe\test.out
+#    Map file     =
+#        F:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\List\test.map
+#    Command line =
+#        -f
+#        F:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Exe\test.out.rsp
+#        (F:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Obj\Driver_11730756078600869996.dir\gpio.o
+#        F:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Obj\Application_4454359601498626787.dir\led.o
+#        F:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Obj\Application_4454359601498626787.dir\main.o
+#        --no_out_extension -o
+#        F:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Exe\test.out
+#        --map
+#        F:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\List\test.map
+#        --config F:\iar\ewarm-9.70.1\arm/config/linker/ST/stm32f103x8.icf
+#        --semihosting --entry __iar_program_start --vfe --text_out locale
+#        --cpu=Cortex-M3 --fpu=None) --diagnostics_format=sarif_stdout
+#        --dependencies=n
+#        F:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Exe\test.out.iar_deps
+#        --dynamic_output
+#        F:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Exe\test.out.iar_dynout
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__CPP_Runtime   = 1
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because --advanced_heap
+was not specified and the application did not appear to
+be primarily optimized for speed.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x800'0000 {  ro section .intvec };
+"P1":  place in [from 0x800'0000 to 0x800'ffff] {  ro };
+define block CSTACK with size = 2K, alignment = 8 { };
+define block HEAP with size = 2K, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2000'4fff] {
+           rw,  block CSTACK,  block HEAP };
+
+  Section   Kind         Address  Alignment   Size  Object
+  -------   ----         -------  ---------   ----  ------
+"A0":                                         0x40
+  .intvec   ro code   0x800'0000          4   0x40  vector_table_M.o [4]
+                    - 0x800'0040              0x40
+
+"P1":                                        0x1be
+  .text     ro code   0x800'0040          4   0xa8  led.o [1]
+  .text     ro code   0x800'00e8          2   0x66  gpio.o [2]
+  .text     ro code   0x800'014e          2    0x2  vectortrap_M.o [4]
+  .text     ro code   0x800'0150          4   0x40  main.o [1]
+  .text     ro code   0x800'0190          4   0x22  cmain.o [4]
+  .text     ro code   0x800'01b2          2    0x4  low_level_init.o [3]
+  .text     ro code   0x800'01b6          2    0x4  exit.o [3]
+  .text     ro code   0x800'01bc          4    0x4  cexit.o [4]
+  .text     ro code   0x800'01c0          4    0xa  cexit_2.o [4]
+  .text     ro code   0x800'01cc          4   0x14  exit.o [5]
+  .text     ro code   0x800'01e0          4   0x1e  cstartup_M.o [4]
+                    - 0x800'01fe             0x1be
+
+"P2":                                        0x808
+  .noinit   uninit   0x2000'0000          4    0x4  led.o [1]
+  CSTACK             0x2000'0008          8  0x800  <Block>
+    CSTACK  uninit   0x2000'0008             0x800  <Block tail>
+                   - 0x2000'0808             0x808
+
+Absolute sections, part 1 of 4:               0x1c
+  .noinit   uninit   0x4001'0800              0x1c  gpio.o [2]
+                   - 0x4001'081c              0x1c
+
+Absolute sections, part 2 of 4:               0x1c
+  .noinit   uninit   0x4001'0c00              0x1c  gpio.o [2]
+                   - 0x4001'0c1c              0x1c
+
+Absolute sections, part 3 of 4:               0x1c
+  .noinit   uninit   0x4001'1000              0x1c  gpio.o [2]
+                   - 0x4001'101c              0x1c
+
+Absolute sections, part 4 of 4:               0x30
+  .noinit   uninit   0x4002'1000              0x30  main.o [1]
+                   - 0x4002'1030              0x30
+
+Unused ranges:
+
+         From           To    Size
+         ----           --    ----
+   0x800'01fe   0x800'ffff  0xfe02
+  0x2000'0808  0x2000'4fff  0x47f8
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module            ro code  rw data  rw data
+                                         (abs)
+    ------            -------  -------  -------
+command line/config:
+    -------------------------------------------
+    Total:
+
+F:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Obj\Application_4454359601498626787.dir: [1]
+    led.o                 168        4
+    main.o                 64                48
+    -------------------------------------------
+    Total:                232        4       48
+
+F:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Obj\Driver_11730756078600869996.dir: [2]
+    gpio.o                102                84
+    -------------------------------------------
+    Total:                102                84
+
+dl7M_tln.a: [3]
+    exit.o                  4
+    low_level_init.o        4
+    -------------------------------------------
+    Total:                  8
+
+rt7M_tl.a: [4]
+    cexit.o                 4
+    cexit_2.o              10
+    cmain.o                34
+    cstartup_M.o           30
+    vector_table_M.o       64
+    vectortrap_M.o          2
+    -------------------------------------------
+    Total:                144
+
+shb_l.a: [5]
+    exit.o                 20
+    -------------------------------------------
+    Total:                 20
+
+    Gaps                    4        4
+    Linker created               2'048
+-----------------------------------------------
+    Grand Total:          510    2'056      132
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                     Address  Size  Type      Object
+-----                     -------  ----  ----      ------
+?main                  0x800'0191        Code  Gb  cmain.o [4]
+BusFault_Handler       0x800'014f        Code  Wk  vectortrap_M.o [4]
+CSTACK$$Base          0x2000'0008         --   Gb  - Linker created -
+CSTACK$$Limit         0x2000'0808         --   Gb  - Linker created -
+DebugMon_Handler       0x800'014f        Code  Wk  vectortrap_M.o [4]
+GPIOA                 0x4001'0800  0x1c  Data  Wk  gpio.o [2]
+GPIOB                 0x4001'0c00  0x1c  Data  Wk  gpio.o [2]
+GPIOC                 0x4001'1000  0x1c  Data  Wk  gpio.o [2]
+GPIO_Mode              0x800'00e9  0x66  Code  Gb  gpio.o [2]
+HardFault_Handler      0x800'014f        Code  Wk  vectortrap_M.o [4]
+Led                   0x2000'0000   0x4  Data  Gb  led.o [1]
+Led_Begin              0x800'0041  0x1e  Code  Gb  led.o [1]
+Led_Blink              0x800'00bd  0x22  Code  Gb  led.o [1]
+Led_Process            0x800'005f  0x5e  Code  Gb  led.o [1]
+MemManage_Handler      0x800'014f        Code  Wk  vectortrap_M.o [4]
+NMI_Handler            0x800'014f        Code  Wk  vectortrap_M.o [4]
+PendSV_Handler         0x800'014f        Code  Wk  vectortrap_M.o [4]
+RCC                   0x4002'1000  0x30  Data  Wk  main.o [1]
+Region$$Table$$Base           0x0         --   Gb  - Linker created -
+Region$$Table$$Limit          0x0         --   Gb  - Linker created -
+SVC_Handler            0x800'014f        Code  Wk  vectortrap_M.o [4]
+SysTick_Handler        0x800'014f        Code  Wk  vectortrap_M.o [4]
+UsageFault_Handler     0x800'014f        Code  Wk  vectortrap_M.o [4]
+__cmain                0x800'0191        Code  Gb  cmain.o [4]
+__exit                 0x800'01cd  0x14  Code  Gb  exit.o [5]
+__iar_program_start    0x800'01e1        Code  Gb  cstartup_M.o [4]
+__low_level_init       0x800'01b3   0x4  Code  Gb  low_level_init.o [3]
+__vector_table         0x800'0000        Data  Gb  vector_table_M.o [4]
+_call_main             0x800'019d        Code  Gb  cmain.o [4]
+_exit                  0x800'01bd        Code  Gb  cexit.o [4]
+_exit_2                0x800'01c1        Code  Gb  cexit_2.o [4]
+exit                   0x800'01b7   0x4  Code  Gb  exit.o [3]
+main                   0x800'0151  0x40  Code  Gb  main.o [1]
+
+
+[1] = F:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Obj\Application_4454359601498626787.dir
+[2] = F:\libraries\C_Cpp\EmbeddedC99\Microcontroller\STM32F1\test_lib\stm32f103c8\Debug\Obj\Driver_11730756078600869996.dir
+[3] = dl7M_tln.a
+[4] = rt7M_tl.a
+[5] = shb_l.a
+
+    510 bytes of readonly  code memory
+  2'056 bytes of readwrite data memory (+ 132 absolute)
+
+Errors: none
+Warnings: none

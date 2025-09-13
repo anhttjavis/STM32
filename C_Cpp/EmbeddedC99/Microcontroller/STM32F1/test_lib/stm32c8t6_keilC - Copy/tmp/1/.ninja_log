@@ -1,0 +1,27 @@
+# ninja log v6
+4	67	7794544878976976	CMakeFiles/database	dcd15028aca1b796
+4	67	7794544878976976	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/1/CMakeFiles/database	dcd15028aca1b796
+4	66	7794544888953605	CMakeFiles/database	dcd15028aca1b796
+4	66	7794544888953605	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/1/CMakeFiles/database	dcd15028aca1b796
+10	105	7794544994473313	CMakeFiles/Group_Main.dir/F_/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC_-_Copy/main.o	fa8f219d835360e4
+15	107	7794544994533349	CMakeFiles/Group_Driver.dir/F_/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC_-_Copy/1_application/led/led.o	f53653e31d129781
+25	115	7794544994633361	CMakeFiles/Group_Driver.dir/F_/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC_-_Copy/driver/gpio.o	a205339a803880dc
+20	125	7794544994583318	CMakeFiles/Group_Driver.dir/F_/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC_-_Copy/1_application/button/button.o	c62ad5d71ebc5fb4
+4	156	7794544994423311	CMakeFiles/Group_Main.dir/23739e1d61c0e462d0f6ccc2d3d0db4f/STM32F1/test_lib/stm32c8t6_keilC_-_Copy/RTE/Device/STM32F103C8/startup_stm32f10x_md.o	f009a165e89ab54
+156	313	7794544995945761	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/out/test/STM32/test.axf	e208a46ca09c408a
+5	73	7794544998378535	CMakeFiles/database	dcd15028aca1b796
+5	73	7794544998378535	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/1/CMakeFiles/database	dcd15028aca1b796
+4	74	7794545186350663	CMakeFiles/database	dcd15028aca1b796
+4	74	7794545186350663	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/1/CMakeFiles/database	dcd15028aca1b796
+3	77	7794545476782839	CMakeFiles/database	dcd15028aca1b796
+3	77	7794545476782839	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/1/CMakeFiles/database	dcd15028aca1b796
+4	68	7794548409773709	CMakeFiles/database	dcd15028aca1b796
+4	68	7794548409773709	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/1/CMakeFiles/database	dcd15028aca1b796
+4	515	7794548816083585	CMakeFiles/Group_Main.dir/F_/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC_-_Copy/main.o	fa8f219d835360e4
+516	583	7794548821200443	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/out/test/STM32/test.axf	e208a46ca09c408a
+3	70	7794548822685216	CMakeFiles/database	dcd15028aca1b796
+3	70	7794548822685216	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/1/CMakeFiles/database	dcd15028aca1b796
+3	91	7794552551597516	CMakeFiles/Group_Main.dir/F_/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC_-_Copy/main.o	fa8f219d835360e4
+91	158	7794552552473678	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/out/test/STM32/test.axf	e208a46ca09c408a
+3	68	7794552553916247	CMakeFiles/database	dcd15028aca1b796
+3	68	7794552553916247	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/1/CMakeFiles/database	dcd15028aca1b796

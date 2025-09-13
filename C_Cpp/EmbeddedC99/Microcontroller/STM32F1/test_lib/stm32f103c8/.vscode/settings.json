@@ -1,0 +1,10 @@
+{
+    "cSpell.words": [
+        "GPIOC",
+        "IOPC"
+    ],
+    "files.associations": {
+        "led.h": "c",
+        "string.h": "c"
+    }
+}

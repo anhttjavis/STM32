@@ -1,0 +1,15 @@
+build-idx:
+  generated-by: csolution version 2.10.0
+  csolution: test.csolution.yml
+  tmpdir: tmp
+  cprojects:
+    - cproject: test.cproject.yml
+  cbuilds:
+    - cbuild: test+STM32.cbuild.yml
+      project: test
+      configuration: +STM32
+      messages:
+        info:
+          - test.cbuild-pack.yml - file is already up-to-date
+          - test+STM32.cbuild-run.yml - file generated successfully
+          - test+STM32.cbuild.yml - file is already up-to-date

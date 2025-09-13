@@ -1,0 +1,6 @@
+F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/1/CMakeFiles/database.dir
+F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/1/CMakeFiles/test+STM32.dir
+F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/1/CMakeFiles/Group_Main.dir
+F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/1/CMakeFiles/Group_Driver.dir
+F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/1/CMakeFiles/edit_cache.dir
+F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/1/CMakeFiles/rebuild_cache.dir

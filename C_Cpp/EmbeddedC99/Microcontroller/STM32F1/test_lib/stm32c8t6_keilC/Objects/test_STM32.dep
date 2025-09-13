@@ -1,0 +1,22 @@
+Dependencies for Project 'test', Target 'STM32': (DO NOT MODIFY !)
+CompilerVersion: 6240000::V6.24::ARMCLANG
+F (.\main.c)(0x68C52B61)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./driver/include -I ./1_application/include -I ./include-IC:/Users/T/AppData/Local/Arm/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_MD-o ./objects/main.o -MMD)
+I (driver\include\gpio.h)(0x68C51FF3)
+I (driver\include\define.h)(0x68C428D1)
+I (driver\include\rcc.h)(0x68C319BF)
+I (1_application\include\led.h)(0x68C4D646)
+I (1_application\include\button.h)(0x68C4F18F)
+F (.\RTE\Device\STM32F103C8\startup_stm32f10x_md.s)(0x68AD98D2)(--target=arm-arm-none-eabi -mcpu=cortex-m3 -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4-IC:/Users/T/AppData/Local/Arm/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-Wa,armasm,--pd,"__UVISION_VERSION SETA 543" -Wa,armasm,--pd,"STM32F10X_MD SETA 1"-o ./objects/startup_stm32f10x_md.o)
+F (.\1_application\led\led.c)(0x68C4D62A)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./driver/include -I ./1_application/include -I ./include-IC:/Users/T/AppData/Local/Arm/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_MD-o ./objects/led.o -MMD)
+I (1_application\include\led.h)(0x68C4D646)
+I (include\config.h)(0x68C52017)
+I (driver\include\gpio.h)(0x68C51FF3)
+I (driver\include\define.h)(0x68C428D1)
+F (.\1_application\button\button.c)(0x68C4FEC8)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./driver/include -I ./1_application/include -I ./include-IC:/Users/T/AppData/Local/Arm/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_MD-o ./objects/button.o -MMD)
+I (1_application\include\button.h)(0x68C4F18F)
+I (include\config.h)(0x68C52017)
+I (driver\include\gpio.h)(0x68C51FF3)
+I (driver\include\define.h)(0x68C428D1)
+F (.\driver\gpio.c)(0x68C51FDC)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./driver/include -I ./1_application/include -I ./include-IC:/Users/T/AppData/Local/Arm/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_MD-o ./objects/gpio.o -MMD)
+I (driver\include\gpio.h)(0x68C51FF3)
+I (driver\include\define.h)(0x68C428D1)

@@ -1,0 +1,20 @@
+# ninja log v6
+1	87	7792981942309276	F:/libraries/C_C++/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/BrowseInfo/sources_3101483170402872225.dir/main.c.json	61aaa549dda450d0
+88	103	7792981943179731	F:/libraries/C_C++/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/compile_commands.json	bd3c903d6b567c70
+1	87	7793128467034911	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/BrowseInfo/sources_3101483170402872225.dir/main.c.json	dc8e5314a4539cd5
+88	100	7793128467904916	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/compile_commands.json	f635c3e4a0aa20af
+1	78	7793148637129193	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/BrowseInfo/sources_3101483170402872225.dir/main.c.json	6cf53c2282077b5c
+80	90	7793148637919183	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/compile_commands.json	f635c3e4a0aa20af
+1	88	7793586182454919	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/BrowseInfo/driver_16109309872762563597.dir/gpio.c.json	641e75df9e6af7dc
+89	106	7793586183332593	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/compile_commands.json	a79e82daa9c8c1ec
+1	98	7793826216030426	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/BrowseInfo/sources_3101483170402872225.dir/main.c.json	cc0fc4310598d523
+99	196	7793826217009333	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/BrowseInfo/driver_16109309872762563597.dir/gpio.c.json	1d74aba0e8a21256
+197	215	7793826218001332	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/compile_commands.json	a79e82daa9c8c1ec
+1	95	7793826246653198	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/BrowseInfo/led_10161194503931039746.dir/led.c.json	730cb1a33a403d78
+95	185	7793826247602440	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/BrowseInfo/sources_3101483170402872225.dir/main.c.json	6cf53c2282077b5c
+185	272	7793826248495073	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/BrowseInfo/driver_16109309872762563597.dir/gpio.c.json	641e75df9e6af7dc
+273	288	7793826249369741	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/compile_commands.json	60d0a9f74351618d
+0	90	7793826710443726	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/BrowseInfo/led_10161194503931039746.dir/led.c.json	ecb6118e5485e09e
+90	177	7793826711336697	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/BrowseInfo/sources_3101483170402872225.dir/main.c.json	cc0fc4310598d523
+178	263	7793826712215726	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/BrowseInfo/driver_16109309872762563597.dir/gpio.c.json	1d74aba0e8a21256
+264	279	7793826713075731	F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32f103c8/Debug/compile_commands.json	60d0a9f74351618d

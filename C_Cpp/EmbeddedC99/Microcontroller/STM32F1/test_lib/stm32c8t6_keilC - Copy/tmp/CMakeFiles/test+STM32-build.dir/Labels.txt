@@ -1,0 +1,11 @@
+# Target labels
+ test+STM32
+# Source files and their labels
+F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/CMakeFiles/test+STM32-build
+F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/CMakeFiles/test+STM32-build.rule
+F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-build.rule
+F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-configure.rule
+F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-patch.rule
+F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-update.rule
+F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-download.rule
+F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/test_lib/stm32c8t6_keilC - Copy/tmp/test+STM32/src/test+STM32-stamp/test+STM32-mkdir.rule

@@ -1,0 +1,6 @@
+{
+    "debug.hideSlowPreLaunchWarning": true,
+    "clangd.arguments": [
+        "--compile-commands-dir=f:\\libraries\\C_Cpp\\EmbeddedC99\\Microcontroller\\STM32F1\\test_lib\\stm32c8t6_keilC - Copy\\out\\test\\STM32"
+    ]
+}

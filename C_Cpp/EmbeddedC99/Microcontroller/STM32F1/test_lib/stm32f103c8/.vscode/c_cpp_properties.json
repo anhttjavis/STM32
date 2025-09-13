@@ -1,0 +1,22 @@
+{
+    "configurations": [
+      {
+        "name": "STM32F103C8T6",
+        "includePath": [
+          "${workspaceFolder}/**",
+          "F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/driver/include",
+          "F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/STM32F1/driver/",
+          "F:/libraries/C_Cpp/EmbeddedC99/Microcontroller/1_application/include"
+        ],
+        "defines": [
+          "__root=",
+          "__no_init=",
+          "__task=",
+          "__weak=",
+          "__packed=",
+          "__intrinsic="
+        ]
+      }
+    ],
+    "version": 4
+  }
